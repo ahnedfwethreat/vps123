@@ -248,15 +248,15 @@ create_new_vm() {
     read -s PASSWORD; echo
     PASSWORD=${PASSWORD:-$DEF_PASS}
 
-    printf "${CYAN}Disk [500G]: ${RESET}"
-    read DISK_SIZE; DISK_SIZE=${DISK_SIZE:-500G}
+    printf "${CYAN}Disk [1000G]: ${RESET}"
+    read DISK_SIZE; DISK_SIZE=${DISK_SIZE:-1000G}
     until validate_input size "$DISK_SIZE"; do
         printf "${CYAN}Disk: ${RESET}"
         read DISK_SIZE
     done
 
-    printf "${CYAN}RAM MB [500000]: ${RESET}"
-    read MEMORY; MEMORY=${MEMORY:-500000}
+    printf "${CYAN}RAM MB [1000000]: ${RESET}"
+    read MEMORY; MEMORY=${MEMORY:-1000000}
     until validate_input number "$MEMORY"; do
         printf "${CYAN}RAM: ${RESET}"
         read MEMORY
